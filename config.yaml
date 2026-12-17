@@ -1,0 +1,16 @@
+title: Ned Franklin
+description: Portfolio
+url: "https://ned-franklin.github.io"
+baseurl: ""
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
