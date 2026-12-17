@@ -1,0 +1,26 @@
+:root {
+  --bg: #c4be9c;
+  --text: #424927;
+  --accent: #975545;
+}
+body {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.75rem;
+}
+nav a { margin-right: 1rem; }
+a { color: var(--accent); }
+img { max-width: 100%; height: auto; }
+footer { margin-top: 3rem; font-size: 0.85rem; }
