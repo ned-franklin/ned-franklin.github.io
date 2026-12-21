@@ -102,7 +102,7 @@ main h2 {
 
 /* 5. Footer (photo fades from transparent into the sky) --- */
 .site-footer {
-  --fade: 45%;
+  --fade: 30%;
   position: relative;
   isolation: isolate;
   margin-top: auto;
