@@ -16,25 +16,22 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-body {
-  margin: 0;
-  min-height: 100vh;
-  min-height: 100dvh;
-  display: flex;
-  flex-direction: column;
-  background: var(--bg);
-  color: var(--text);
-  font-family: var(--font);
-  line-height: 1.6;
-}
+body { background: var(--sky); color: var(--text); }
 
-.wrap {
-  width: 100%;
+.site-header { border-bottom: 3px solid var(--sand); }
+
+main.wrap {
+  flex: none;
+  width: calc(100% - 1.5rem);
   max-width: 46rem;
-  margin: 0 auto;
-  padding: 0 1.25rem;
+  margin: 1.5rem auto 2.5rem;
+  padding: 1.5rem 1.25rem 2rem;
+  background: var(--card);
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(13, 42, 82, 0.18);
 }
-main.wrap { flex: 1; padding-top: 1.5rem; padding-bottom: 2rem; }
+main h2 { border-bottom: 2px solid var(--sand); padding-bottom: 0.2rem; }
+.photo figcaption { color: var(--muted); opacity: 1; }
 
 a { color: var(--accent); }
 img { max-width: 100%; height: auto; }
