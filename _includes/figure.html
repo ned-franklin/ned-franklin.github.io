@@ -1,0 +1,6 @@
+<figure class="photo {{ include.class }}">
+<img src="{{ include.src | relative_url }}" alt="{{ include.alt }}" loading="lazy"{% if include.width %} width="{{ include.width }}" height="{{ include.height }}"{% endif %}>
+{%- if include.caption %}
+<figcaption>{{ include.caption }}</figcaption>
+{%- endif %}
+</figure>
