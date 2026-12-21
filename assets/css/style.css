@@ -102,19 +102,13 @@ main h2 {
 
 /* 5. Footer (photo fades from transparent into the sky) --- */
 .site-footer {
-  --fade: 30%;
+  --footer-h: clamp(14rem, 34vw, 34rem);
+  --fade: max(2rem, calc(var(--footer-h) - 19.6vw));
   position: relative;
   isolation: isolate;
   margin-top: auto;
   padding: 1.5rem 0;
-  min-height: clamp(14rem, 34vw, 34rem);
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  background: none;
-  color: var(--footer-text);
-  font-size: 0.9rem;
-  text-align: center;
+  min-height: var(--footer-h);
 }
 .site-footer::before {
   content: "";
